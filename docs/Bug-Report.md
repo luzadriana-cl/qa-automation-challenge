@@ -34,36 +34,34 @@ con una cantidad inferior a la seleccionada originalmente.
 | RAM | 2 GB | 8 GB |
 | HDD | 320 GB | 400 GB |
 | Software | Ninguno | Image Viewer, Office Suite y Other Office Suite |
-| Cantidad | 2 | 1 |
+| Cantidad | 2 | 3 |
 | Precio unitario | 815.00 | 1205.00 |
 
 **Steps to Reproduce**
 
 1. Acceder a la publicación de Build your own cheap computer.
 2. Agregar dos unidades con la configuración A.
-3. Agregar una unidad con la configuración B.
+3. Agregar tres unidad con la configuración B.
 4. Ingresar a Shopping cart.
 5. Seleccionar Edit sobre el producto con la configuración B.
 6. Modificar sus características para que coincidan con la configuración A.
-7. Mantener la cantidad en una unidad y presionar Update.
+7. Mantener la cantidad en tres unidades y presionar Update.
 8. Ingresar nuevamente a Shopping cart.
 
 **Actual Result**
 
-El carrito conserva únicamente una unidad con la configuración A,
-descartando las dos unidades preexistentes.
+El carrito conserva únicamente tres unidades con la configuración A,
+descartando las dos unidades preexistentes que ya estaban en el carrito.
 
-- Cantidad total: 1.
-- Subtotal: 815.00.
+- Cantidad total: 3.
 
 **Expected Result**
 
 La modificación de las características del producto debería
-conservar las tres unidades originalmente seleccionadas,
+conservar las dos unidades originalmente seleccionadas,
 independientemente de cómo se agrupen las líneas del carrito.
 
-- Cantidad total: 3.
-- Subtotal: 2445.00.
+- Cantidad total: 5.
 
 **Evidence**
 
